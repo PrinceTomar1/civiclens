@@ -7,10 +7,9 @@
 
 ## 🌐 Live Demo
 
-🔗 **Visit the Deployed Website:**  
-👉 [https://civiclens-local-issue-resolver.onrender.com/]([https://view-civic.lovable.app/](https://civiclens-local-issue-resolver.onrender.com/))
+🔗 **Visit the Deployed Website:** [civiclens-ten.vercel.app](https://civiclens-ten.vercel.app)
 
-> Explore the live version hosted on **Lovable**, featuring real-time updates, map-based reporting, and Supabase-backed infrastructure.
+> Explore the live version, featuring real-time updates and Supabase-backed infrastructure.
 
 ---
 
@@ -20,7 +19,6 @@ CivicLens bridges the gap between **citizens** and **local authorities** through
 Citizens can log issues with geolocation and photos, while authorities can manage, resolve, and update complaints in real time.
 
 ### ✨ Key Highlights
-- 🗺️ **Map-based complaint reporting** using Google Maps API  
 - 📸 **Photo uploads** for visual evidence  
 - 🔔 **Real-time updates** for status tracking  
 - 🏛️ **Role-based dashboards** for users, authorities, and admins  
@@ -78,11 +76,10 @@ Below are screenshots of demonstration of live project of our website:
 
 | Layer | Technologies |
 |-------|---------------|
-| **Frontend** | Next.js 14 (App Router) · TypeScript · TailwindCSS · shadcn/ui · React Query · Axios |
-| **Backend** | Next.js API Routes + Supabase (Auth, DB, Storage) |
+| **Frontend** | Vite · React · TypeScript · TailwindCSS · shadcn/ui · React Router |
+| **Backend** | Supabase (Auth, DB, Storage) |
 | **Database** | Supabase Postgres with RLS (Row-Level Security) |
-| **Maps** | Google Maps API (`@react-google-maps/api`) |
-| **Deployment** | Lovable (Full-stack hosting) |
+| **Deployment** | Vercel |
 | **Keep Alive** | Supabase Edge Function + Cron job |
 | **Version Control** | Git + GitHub |
 
@@ -92,37 +89,32 @@ Below are screenshots of demonstration of live project of our website:
 
 ### 1️⃣ Clone the Repository
 
-"bash
-<br>
-<br>
-git clone https://github.com/your-username/civiclens.git
+```bash
+git clone https://github.com/PrinceTomar1/civiclens.git
 cd civiclens
+```
 
 ### 2️⃣ Install Dependencies
-"bash
-<br>
-<br>
+
+```bash
 npm install
-
-
+```
 
 ### 3️⃣ Configure Environment Variables
-<br>
-Create a .env.local file in the project root:
-<br>
-<br>
-NEXT_PUBLIC_SUPABASE_URL=YOUR_SUPABASE_URL
-<br>
-NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
-<br>
-SUPABASE_SERVICE_ROLE_KEY=YOUR_SUPABASE_SERVICE_ROLE_KEY
-<br>
-NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=YOUR_MAPS_KEY
-<br>
 
+Create a `.env` file in the project root:
+
+```
+VITE_SUPABASE_PROJECT_ID=your-project-id
+VITE_SUPABASE_URL=your-supabase-url
+VITE_SUPABASE_PUBLISHABLE_KEY=your-supabase-anon-key
+```
 
 ### 4️⃣ Run Locally
-<br>
-npm run dev
 
+```bash
+npm run dev
+```
+
+Then open **http://localhost:5173**.
 
